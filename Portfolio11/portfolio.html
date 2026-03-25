@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boburbek Shomurodov - Portfolio</title>
+    <meta name="description" content="Personal portfolio of Boburbek Shomurodov, a 14-year-old frontend developer.">
+    <link rel="stylesheet" href="portfolio.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/b0f29e9bfe.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar glass">
+        <div class="nav-brand">BB<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero section-padding">
+            <div class="hero-content">
+                <p class="greeting slide-up">Hello, I am</p>
+                <h1 class="title slide-up-delay-1">Boburbek<br>Shomurodov</h1>
+                <h2 class="subtitle slide-up-delay-2">
+                    I build <span class="typing-text"></span>
+                </h2>
+                <div class="hero-cta slide-up-delay-3">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper slide-up-delay-2">
+                <div class="blob-shape"></div>
+                <div class="hero-image avatar-placeholder">
+                    <span>BB</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section-padding hidden">
+            <div class="section-heading">
+                <h2>01. <span>About Me</span></h2>
+                <div class="heading-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi! I'm <strong>Boburbek Shomurodov</strong>, a 14-year-old developer born on May 17, 2012. I
+                        specialize in building creative and performant web experiences.</p>
+                    <p>I have a strong passion for coding and design, and I love turning ideas into reality using HTML,
+                        CSS, and JavaScript. I'm constantly learning and exploring new technologies to improve my
+                        skills.</p>
+                </div>
+                <div class="about-stats glass">
+                    <div class="stat">
+                        <h3>14</h3>
+                        <p>Years Old</p>
+                    </div>
+                    <div class="stat">
+                        <h3>Front-End</h3>
+                        <p>Developer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section-padding hidden">
+            <div class="section-heading">
+                <h2>02. <span>My Skills</span></h2>
+                <div class="heading-line"></div>
+            </div>
+            <div class="skills-container glass">
+                <div class="skill-category" style="width: 100%;">
+                    <h3>Core Technologies</h3>
+                    <div class="skill-list" style="margin-top: 20px;">
+
+                        <div class="skill-item">
+                            <div class="skill-item-header">
+                                <span>HTML</span>
+                                <span>78%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-progress" style="width: 78%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-header">
+                                <span>CSS</span>
+                                <span>89%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-progress" style="width: 89%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-header">
+                                <span>JavaScript</span>
+                                <span>66%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-progress" style="width: 66%;"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact section-padding hidden">
+            <div class="section-heading">
+                <h2>03. <span>What's Next?</span></h2>
+                <div class="heading-line"></div>
+            </div>
+            <div class="contact-content text-center">
+                <h3 class="contact-title">Get In Touch</h3>
+                <p class="contact-text">I'm currently looking for new learning opportunities and fun projects. Feel free
+                    to say hi!</p>
+                <form class="contact-form glass" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass">
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p>Built with ❤️ and ☕ by Boburbek Shomurodov</p>
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
